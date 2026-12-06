@@ -1,15 +1,19 @@
-IQRA & SAMEER WEDDING WEBSITE
+IQRA & SAMEER — PASTEL PINK NIKAH WEBSITE
 
-Files: index.html, style.css, script.js
+FILES
+- index.html
+- style.css
+- script.js
+- images/nikah-hands.webp
+- images/nikah-signing.webp
 
-GitHub Pages:
-1. Create a new public GitHub repository.
-2. Upload all three files to the repository root.
+GITHUB PAGES
+1. Create a public GitHub repository.
+2. Upload all files and folders in this package to the repository root.
 3. Open Settings > Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select main branch and /(root), then Save.
-6. Open the published Pages URL after deployment completes.
+4. Choose Deploy from a branch, select main and /(root), then Save.
+5. Your website will publish at https://YOUR-USERNAME.github.io/REPOSITORY-NAME/
 
-The Google Maps buttons currently open a Google Maps search for Kesar Baag, Jodhpur.
-If you have the venue's exact Google Maps pin/share link, replace the map URLs in index.html.
+Both supplied photographs are included in the website.
+Google Maps buttons currently search for Kesar Baag, Jodhpur; replace the URLs in index.html with the venue's exact share link if available.
 No RSVP phone number was provided, so none has been invented.
